@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chronos - Relojería Elegante</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <h1>Chronos</h1>
+                <p>Excelencia en el tiempo</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#colecciones">Colecciones</a></li>
+                    <li><a href="#marcas">Marcas</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                    <li><a href="inicio_sesion.html" class="login-btn">Iniciar Sesión</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h2>Elegancia que perdura en el tiempo</h2>
+            <p>Descubre nuestra exclusiva colección de relojes de lujo, donde la precisión suiza se encuentra con el diseño atemporal.</p>
+            <div class="hero-buttons">
+                <a href="#colecciones" class="btn primary">Ver Colección</a>
+                <a href="#marcas" class="btn secondary">Nuestras Marcas</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Reloj de lujo">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="nosotros">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Herencia y Precisión</h2>
+                    <p>Desde 1920, Chronos ha sido sinónimo de excelencia en relojería. Cada pieza en nuestra colección representa décadas de artesanía suiza y atención meticulosa al detalle.</p>
+                    <p>Nos enorgullecemos de ofrecer relojes que no solo marcan el tiempo, sino que se convierten en herencias familiares que perduran por generaciones.</p>
+                    <ul class="features">
+                        <li>✅ Garantía de autenticidad</li>
+                        <li>✅ Servicio de mantenimiento especializado</li>
+                        <li>✅ Certificación oficial</li>
+                        <li>✅ Asesoramiento personalizado</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1547996160-81dfd9c4b1cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Taller de relojería">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections Section -->
+    <section class="collections" id="colecciones">
+        <div class="container">
+            <h2>Colecciones Exclusivas</h2>
+            <p class="section-subtitle">Descubre nuestras líneas de relojes cuidadosamente seleccionadas</p>
+            
+            <div class="categories">
+                <button class="category-btn active" data-category="all">Todas</button>
+                <button class="category-btn" data-category="clasicos">Clásicos</button>
+                <button class="category-btn" data-category="deportivos">Deportivos</button>
+                <button class="category-btn" data-category="lujo">Alta Relojería</button>
+            </div>
+
+            <div class="collections-grid">
+                <!-- Watch 1 -->
+                <div class="watch-card" data-category="clasicos">
+                    <div class="watch-image">
+                        <img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Reloj Clásico">
+                    </div>
+                    <div class="watch-info">
+                        <h3>Heritage 1920</h3>
+                        <p>Reloj de vestir con caja de acero inoxidable y esfera azul zafiro.</p>
+                        <div class="watch-price">
+                            <span class="price">$8,500</span>
+                            <button class="view-details">Ver Detalles</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Watch 2 -->
+                <div class="watch-card" data-category="deportivos">
+                    <div class="watch-image">
+                        <img src="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Reloj Deportivo">
+                    </div>
+                    <div class="watch-info">
+                        <h3>Chronograph Pro</h3>
+                        <p>Cronógrafo profesional con resistencia al agua de 200m.</p>
+                        <div class="watch-price">
+                            <span class="price">$12,200</span>
+                            <button class="view-details">Ver Detalles</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Watch 3 -->
+                <div class="watch-card" data-category="lujo">
+                    <div class="watch-image">
+                        <img src="https://images.unsplash.com/photo-1587836374828-4dbafa94cf0e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Reloj de Lujo">
+                    </div>
+                    <div class="watch-info">
+                        <h3>Grand Master</h3>
+                        <p>Edición limitada con movimiento tourbillon y caja de oro blanco.</p>
+                        <div class="watch-price">
+                            <span class="price">$45,000</span>
+                            <button class="view-details">Ver Detalles</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Watch 4 -->
+                <div class="watch-card" data-category="clasicos">
+                    <div class="watch-image">
+                        <img src="https://images.unsplash.com/photo-1547996160-81dfd9c4b1cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Reloj Elegante">
+                    </div>
+                    <div class="watch-info">
+                        <h3>Classic Elegance</h3>
+                        <p>Reloj de cuero con esfera simple y marcadores romanos.</p>
+                        <div class="watch-price">
+                            <span class="price">$6,800</span>
+                            <button class="view-details">Ver Detalles</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Watch 5 -->
+                <div class="watch-card" data-category="deportivos">
+                    <div class="watch-image">
+                        <img src="https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Reloj Buceo">
+                    </div>
+                    <div class="watch-info">
+                        <h3>Diver 300</h3>
+                        <p>Reloj de buceo profesional con bisel giratorio unidireccional.</p>
+                        <div class="watch-price">
+                            <span class="price">$9,500</span>
+                            <button class="view-details">Ver Detalles</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Watch 6 -->
+                <div class="watch-card" data-category="lujo">
+                    <div class="watch-image">
+                        <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Reloj Complicado">
+                    </div>
+                    <div class="watch-info">
+                        <h3>Complication Royal</h3>
+                        <p>Calendario perpetuo con fases de la luna y reserva de marcha.</p>
+                        <div class="watch-price">
+                            <span class="price">$68,000</span>
+                            <button class="view-details">Ver Detalles</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands Section -->
+    <section class="brands" id="marcas">
+        <div class="container">
+            <h2>Marcas Exclusivas</h2>
+            <p class="section-subtitle">Trabajamos con las más prestigiosas manufacturas relojeras</p>
+            
+            <div class="brands-grid">
+                <div class="brand-card">
+                    <div class="brand-logo">ROLEX</div>
+                    <p>Precisión y elegancia atemporal desde 1905</p>
+                </div>
+
+                <div class="brand-card">
+                    <div class="brand-logo">OMEGA</div>
+                    <p>Innovación y herencia en cada medición</p>
+                </div>
+
+                <div class="brand-card">
+                    <div class="brand-logo">PATEK PHILIPPE</div>
+                    <p>Nunca posees un Patek Philippe, solo lo custodia para la siguiente generación</p>
+                </div>
+
+                <div class="brand-card">
+                    <div class="brand-logo">AUDEMARS PIGUET</div>
+                    <p>Artesanía suiza y diseño vanguardista</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <h2>Servicios de Excelencia</h2>
+            <p class="section-subtitle">Cuidamos cada detalle para garantizar la perfección de su reloj</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🛠️</div>
+                    <h3>Mantenimiento</h3>
+                    <p>Servicio completo de mantenimiento y ajuste por relojeros certificados.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">💎</div>
+                    <h3>Autenticación</h3>
+                    <p>Certificación de autenticidad y evaluación de valor para piezas exclusivas.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">📦</div>
+                    <h3>Garantía Extendida</h3>
+                    <p>Programas de garantía extendida y servicios post-venta premium.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🎁</div>
+                    <h3>Personalización</h3>
+                    <p>Servicios de grabado y personalización para ocasiones especiales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <h2>Salón Exclusivo</h2>
+            <p class="section-subtitle">Visite nuestro showroom para una experiencia personalizada</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>📍 Dirección</h3>
+                        <p>Avenida del Lujo 123<br>Distrito Diamante<br>Ciudad Elegante</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>📞 Teléfono</h3>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>✉️ Email</h3>
+                        <p>concierge@chronos.com</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>🕒 Horarios</h3>
+                        <p>Lunes a Viernes: 10:00 am - 7:00 pm<br>Sábado: 11:00 am - 5:00 pm<br>Domingo: Cerrado</p>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3>Solicitar Cita</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Nombre completo" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Teléfono" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="">Interés particular</option>
+                                <option value="compra">Compra</option>
+                                <option value="mantenimiento">Mantenimiento</option>
+                                <option value="valoracion">Valoración</option>
+                                <option value="consulta">Consulta general</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Mensaje adicional" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn primary">Solicitar Cita</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Chronos</h3>
+                    <p>Excelencia en relojería desde 1920. Donde el tiempo encuentra su expresión más elegante.</p>
+                    <div class="social-links">
+                        <a href="#">Instagram</a>
+                        <a href="#">Facebook</a>
+                        <a href="#">LinkedIn</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Enlaces</h3>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#colecciones">Colecciones</a></li>
+                        <li><a href="#marcas">Marcas</a></li>
+                        <li><a href="#nosotros">Nosotros</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Servicios</h3>
+                    <ul>
+                        <li><a href="#">Mantenimiento</a></li>
+                        <li><a href="#">Autenticación</a></li>
+                        <li><a href="#">Valoración</a></li>
+                        <li><a href="#">Garantía</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <p>Reciba información sobre nuevas colecciones y eventos exclusivos</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Su email" required>
+                        <button type="submit">Suscribirse</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Chronos Relojería. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
